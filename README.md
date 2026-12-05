@@ -1,4 +1,4 @@
-# Arduino Based Polygraph Monitoring System
+# Arduino Based Polygraph for Lie Detection
 
 ## 1. Introduction
 A semester project that monitors a person's physical responses while they answer questions and highlights changes compared with their resting baseline. This repository contains the **initial 20% implementation**: the complete software foundation running on **simulated sensor data**, designed so real Arduino hardware can be plugged in later without rebuilding the dashboard.
@@ -8,6 +8,9 @@ A semester project that monitors a person's physical responses while they answer
 - Keep the sensor source swappable, so moving from simulation to Arduino means completing one module and changing one setting.
 
 > **Important:** A polygraph is a supporting investigative tool. Changes in heart rate, skin conductivity, breathing or movement are **not proof of lying**. This software only reports changes relative to a baseline.
+
+![Charts](data/readme_screenshots/charts.png)
+![Recorded](data/readme_screenshots/recorded.png)
 
 ## 3. Main Features
 - Live dashboard with four sensor cards and four continuously updating Plotly charts
